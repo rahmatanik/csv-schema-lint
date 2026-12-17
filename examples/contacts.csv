@@ -1,0 +1,4 @@
+email,name,age,plan,joined,zip
+a@example.com,Ana,31,pro,2026-01-02,1207
+b@example.com,,200,gold,2026-13-40,12
+a@example.com,Cy,x,free,2026-02-01,1000
